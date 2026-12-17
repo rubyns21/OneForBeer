@@ -1,0 +1,11 @@
+# Archivos locales del editor y del sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Configuración local
+.env
+.env.*
+!.env.example
