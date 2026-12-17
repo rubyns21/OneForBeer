@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inicio | OneForBeer</title>
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/home.css">
+  <meta name="description" content="Descubre siete cervezas artesanales y encuentra tu estilo según tus gustos.">
+  <link rel="icon" href="assets/marca.svg">
+  <script src="assets/js/cervezas.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
+</head>
+<body>
+  <a class="salto" href="#contenido">Saltar al contenido</a>
+  <header class="cabecera">
+    <div class="contenedor barra">
+      <a class="marca" href="index.html"><img src="assets/marca.svg" width="36" height="36" alt="">One<span>For</span>Beer</a>
+      <button class="menu-boton" type="button" aria-expanded="false" aria-controls="navegacion" data-menu-boton>Menú</button>
+      <nav id="navegacion" class="navegacion" data-menu aria-label="Navegación principal">
+        <a href="index.html" aria-current="page">Inicio</a>
+        <a href="cervezas.html">Cervezas</a>
+        <a href="index.html#recomendador">Test de sabor</a>
+        <a href="cervezas.html?favoritas=1">Favoritas</a>
+        <a href="contacto.html">Contacto</a>
+      </nav>
+    </div>
+  </header>
+  <main id="contenido">
+    <section class="hero">
+      <div class="contenedor hero-contenido">
+        <div>
+          <p class="etiqueta">OneForBeer · Cerveza artesanal</p>
+          <h1>Siete cervezas.<br><em>Tu estilo.</em></h1>
+          <p>Del cítrico de una IPA al cacao de una Stout. Explora la colección y descubre qué servir en tu próxima comida.</p>
+          <a class="boton" href="cervezas.html">Explorar cervezas →</a>
+          <a class="enlace" href="#recomendador">Hacer el test de sabor</a>
+        </div>
+        <img src="assets/imagenes/hero-oneforbeer-960.jpg" width="960" height="1440"
+          srcset="assets/imagenes/hero-oneforbeer-480.jpg 480w, assets/imagenes/hero-oneforbeer-960.jpg 960w"
+          sizes="(max-width: 700px) 100vw, 46vw" fetchpriority="high" alt="Botella OneForBeer entre espigas de cebada">
+      </div>
+    </section>
+    <section class="seccion contenedor">
+      <h2>Nuestras cervezas</h2>
+      <p>Tres estilos para empezar a explorar.</p>
+      <div class="rejilla" data-destacadas></div>
+      <a class="enlace" href="cervezas.html">Ver catálogo completo →</a>
+    </section>
+    <section class="historia seccion" id="recomendador">
+      <div class="contenedor">
+        <p class="etiqueta">Test de sabor</p>
+        <h2>¿Qué te apetece hoy?</h2>
+        <form data-test>
+          <label>Perfil de sabor
+            <select name="perfil">
+              <option value="ligera">Ligero y fresco</option>
+              <option value="frutal">Cítrico o tropical</option>
+              <option value="malta">Caramelo o cacao</option>
+              <option value="especias">Especiado</option>
+            </select>
+          </label>
+          <label>Amargor
+            <select name="ibu">
+              <option value="18">Suave</option>
+              <option value="30">Medio</option>
+              <option value="55">Intenso</option>
+            </select>
+          </label>
+          <label>Graduación
+            <select name="abv">
+              <option value="5">Hasta 5 %</option>
+              <option value="6">Más de 5 %</option>
+            </select>
+          </label>
+          <button class="boton">Ver mi recomendación</button>
+        </form>
+        <div data-recomendacion aria-live="polite"></div>
+      </div>
+    </section>
+  </main>
+  <footer class="pie">
+    <div class="contenedor pie-interior">
+      <a class="marca" href="index.html"><img src="assets/marca.svg" width="36" height="36" alt="">One<span>For</span>Beer</a>
+      <p>© <span data-anio>2026</span> OneForBeer. Proyecto educativo ficticio.</p>
+      <a href="contacto.html">Contacto</a>
+    </div>
+  </footer>
+</body>
+</html>

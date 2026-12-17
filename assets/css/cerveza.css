@@ -1,0 +1,78 @@
+/* ficha individual */
+.detalle {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: start;
+  margin-top: 16px;
+}
+.detalle__visual {
+  border-radius: 8px;
+  overflow: hidden;
+}
+.detalle__imagen {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4/5;
+  object-fit: cover;
+}
+.datos {
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 10px;
+  margin: 24px 0;
+}
+.datos div {
+  border-top: 2px solid var(--dorado);
+  padding: 8px 0;
+}
+.datos dt {
+  font-size: .8rem;
+  font-weight: bold;
+}
+.datos dd {
+  margin: 0;
+}
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+.chip {
+  background: #e1e9db;
+  padding: 4px 12px;
+  border-radius: 20px;
+  color: var(--verde);
+}
+.detalle__contenido h2 {
+  font-size: 1.4rem;
+}
+@media(max-width:760px) {
+  .detalle {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  .detalle__visual {
+    min-height: 260px;
+  }
+}
+/* animación suave de entrada */
+.detalle__visual {
+  animation: entrada .45s ease both;
+}
+@keyframes entrada {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@media(prefers-reduced-motion:reduce) {
+  .detalle__visual {
+    animation: none;
+  }
+}

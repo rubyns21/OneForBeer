@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cervezas | OneForBeer</title>
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/cervezas.css">
+  <meta name="description" content="Filtra, compara y guarda tus cervezas artesanales favoritas.">
+  <link rel="icon" href="assets/marca.svg">
+  <script src="assets/js/cervezas.js" defer></script>
+  <script src="assets/js/catalogo.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
+</head>
+<body>
+  <a class="salto" href="#contenido">Saltar al contenido</a>
+  <header class="cabecera">
+    <div class="contenedor barra">
+      <a class="marca" href="index.html"><img src="assets/marca.svg" width="36" height="36" alt="">One<span>For</span>Beer</a>
+      <button class="menu-boton" type="button" aria-expanded="false" aria-controls="navegacion" data-menu-boton>Menú</button>
+      <nav id="navegacion" class="navegacion" data-menu aria-label="Navegación principal">
+        <a href="index.html">Inicio</a>
+        <a href="cervezas.html" aria-current="page">Cervezas</a>
+        <a href="index.html#recomendador">Test de sabor</a>
+        <a href="cervezas.html?favoritas=1">Favoritas</a>
+        <a href="contacto.html">Contacto</a>
+      </nav>
+    </div>
+  </header>
+  <main id="contenido">
+    <section class="encabezado">
+      <div class="contenedor"><h1>Nuestras cervezas</h1><p>Explora nuestro catálogo y encuentra tu estilo.</p></div>
+    </section>
+    <section class="seccion contenedor">
+      <form class="filtros" role="search">
+        <label>Buscar cerveza<input type="search" data-busqueda placeholder="Nombre o estilo"></label>
+        <label>Estilo<select data-estilo><option value="">Todos los estilos</option></select></label>
+        <label>Disponibilidad<select data-disponibilidad><option value="">Todas</option><option value="disponible">Disponibles</option><option value="agotada">Agotadas</option></select></label>
+        <label>Ordenar por
+          <select data-orden>
+            <option value="">Colección</option>
+            <option value="nombre">Nombre (A–Z)</option>
+            <option value="abv">Menor graduación</option>
+            <option value="ibu">Menor amargor</option>
+          </select>
+        </label>
+        <div class="acciones">
+          <label><input type="checkbox" data-favoritas> Solo favoritas</label>
+          <button type="reset">Limpiar filtros</button>
+        </div>
+      </form>
+      <p data-resultados aria-live="polite"></p>
+      <div class="rejilla" data-catalogo></div>
+      <div class="comparador" hidden>
+        <span data-resumen></span>
+        <button data-comparar>Comparar</button>
+        <button data-vaciar>Vaciar</button>
+      </div>
+      <dialog aria-labelledby="titulo-comparacion">
+        <form method="dialog"><button>Cerrar ×</button></form>
+        <h2 id="titulo-comparacion">Comparativa</h2>
+        <div class="tabla"><table></table></div>
+      </dialog>
+      <noscript>Activa JavaScript para consultar el catálogo.</noscript>
+    </section>
+  </main>
+  <footer class="pie">
+    <div class="contenedor pie-interior">
+      <a class="marca" href="index.html"><img src="assets/marca.svg" width="36" height="36" alt="">One<span>For</span>Beer</a>
+      <p>© <span data-anio>2026</span> OneForBeer. Proyecto educativo ficticio.</p>
+      <a href="contacto.html">Contacto</a>
+    </div>
+  </footer>
+</body>
+</html>

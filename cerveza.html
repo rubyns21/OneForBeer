@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ficha de cerveza | OneForBeer</title>
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/cerveza.css">
+  <meta name="description" content="Explora el perfil de sabor, el amargor y los maridajes de esta cerveza.">
+  <link rel="icon" href="assets/marca.svg">
+  <script src="assets/js/cervezas.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
+</head>
+<body>
+  <a class="salto" href="#contenido">Saltar al contenido</a>
+  <header class="cabecera">
+    <div class="contenedor barra">
+      <a class="marca" href="index.html"><img src="assets/marca.svg" width="36" height="36" alt="">One<span>For</span>Beer</a>
+      <button class="menu-boton" type="button" aria-expanded="false" aria-controls="navegacion" data-menu-boton>Menú</button>
+      <nav id="navegacion" class="navegacion" data-menu aria-label="Navegación principal">
+        <a href="index.html">Inicio</a>
+        <a href="cervezas.html">Cervezas</a>
+        <a href="index.html#recomendador">Test de sabor</a>
+        <a href="cervezas.html?favoritas=1">Favoritas</a>
+        <a href="contacto.html">Contacto</a>
+      </nav>
+    </div>
+  </header>
+  <main id="contenido">
+    <section class="seccion contenedor">
+      <a class="enlace" href="cervezas.html">← Volver a cervezas</a>
+      <p data-detalle-error role="status" hidden>Cerveza no encontrada. Vuelve al catálogo.</p>
+      <article class="detalle" data-detalle hidden>
+        <div class="detalle__visual">
+          <button class="guardar"></button>
+          <img class="detalle__imagen" data-detalle-imagen width="960" height="1440" alt="">
+        </div>
+        <div class="detalle__contenido">
+          <p class="etiqueta" data-detalle-estilo></p>
+          <h1 data-detalle-nombre></h1>
+          <p data-detalle-descripcion></p>
+          <p class="estado" data-detalle-estado></p>
+          <dl class="datos">
+            <div><dt>ABV</dt><dd data-detalle-abv></dd></div>
+            <div><dt>IBU</dt><dd data-detalle-ibu></dd></div>
+            <div><dt>EBC</dt><dd data-detalle-ebc></dd></div>
+            <div><dt>Formato</dt><dd data-detalle-formato></dd></div>
+          </dl>
+          <h2>Notas de cata</h2><p data-detalle-notas></p>
+          <div class="chips" data-detalle-chips></div>
+          <h2>Maridaje</h2><p data-detalle-maridajes></p>
+          <a class="boton" data-detalle-contacto href="contacto.html">Consultar disponibilidad</a>
+        </div>
+      </article>
+    </section>
+  </main>
+  <footer class="pie">
+    <div class="contenedor pie-interior">
+      <a class="marca" href="index.html"><img src="assets/marca.svg" width="36" height="36" alt="">One<span>For</span>Beer</a>
+      <p>© <span data-anio>2026</span> OneForBeer. Proyecto educativo ficticio.</p>
+      <a href="contacto.html">Contacto</a>
+    </div>
+  </footer>
+</body>
+</html>
